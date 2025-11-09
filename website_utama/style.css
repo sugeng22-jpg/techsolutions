@@ -1,0 +1,565 @@
+:root {
+    --bg: #0C1115;
+    --primary: #2D6C9D;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-style: none;
+    border: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "inter", sans-serif;
+    background-color: var(--bg);
+}
+
+.navbar {
+    padding: 1.5rem 5%;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    z-index: 999;
+    position: fixed;
+}
+
+.navbar .nav-menu {
+    margin-left: auto;
+}
+
+.navbar .nav-menu a {
+   display: inline-block;
+   padding: 1rem;
+   font-size: 0.7rem;
+   color: #fff;
+   font-weight: 300;
+   position: relative;
+}
+
+.navbar .nav-menu a:hover {
+    color: #438cc4;
+    transition: 0.3s;
+}
+
+.navbar .humberger a {
+    color: #fff;
+    transition: 0.3s linear;
+}
+
+.navbar .humberger a:hover {
+    color: var(--primary);
+}
+
+/* hero start */
+.hero {
+    background-image: url('bg.jpg');
+    margin-top: 0;
+    padding-top: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    position: relative;
+}
+
+.hero-teks h3, .hero-teks p, .hero-teks a {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.2s ease forwards;
+}
+
+.hero-teks p {
+    animation-delay: 0.5s;
+}
+
+.hero-teks a {
+    animation-delay: 0.8s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero .hero-teks {
+    position: relative;
+    padding: 1.5rem 5%;
+    top: 20vh;
+    max-width: 50rem;
+}
+
+.hero .hero-teks h3 {
+    font-size: 1.8rem;
+    color: #ffffffd7;
+    font-weight: 700;
+    padding-bottom: 0.5rem;
+    text-shadow: rgba(12, 17, 21, 0.7);
+}
+
+.hero .hero-teks span {
+    font-style: italic;
+}
+
+.hero .hero-teks p {
+    font-size: 0.8rem;
+    font-weight: 200;
+    color: #ffffffd7;
+    padding-bottom: 1rem;
+}
+
+.hero .hero-teks a {
+    display: inline-block;
+    background-color: var(--primary);
+    color: #ffffffd7;
+    padding: 0.5rem 0.7rem;
+    border-radius: 5px;
+    font-size: 0.5;
+    font-weight: 200;
+    transition: 0.3s linear;
+}
+
+.hero .hero-teks a:hover {
+    color: var(--primary);
+    background-color: #fff;
+}
+/* hero finsih */
+
+/* about start */
+.about {
+   padding: 1.5rem 5%;
+   display: flex;
+}
+
+.about img {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: fadeUp 1.5s forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.about img {
+    margin-top: 0.5rem;
+    border-radius: 10px;
+}
+
+.about .about-teks {
+    padding-left: 1.5rem;
+    opacity: 0;
+    transform: translateX(50px);
+    animation: fadeUp 1.5s forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.about .about-teks h3 {
+    font-size: 1.5rem;
+    padding-bottom: 0.6rem;
+    color: #fff;
+    font-weight: 700;
+    padding-top: 0.5rem;
+}
+
+.about .about-teks p {
+    font-size: 0.8rem;
+    font-weight: 100;
+    color: #fff;
+    max-width: 40rem;
+    padding-bottom: 0.6rem;
+    text-align: justify;
+}
+
+.about .about-teks a {
+    color: #438cc4;
+    font-size: 0.8rem;
+    font-weight: 300;
+}
+
+.about .about-teks a:hover {
+    color: #438cc4;
+    text-decoration: underline;
+}
+/* about finish */
+
+/* galeri kerja start */
+.kerja {
+    background-color: var(--primary);
+    height: 130vh;
+    width: 100%;
+    margin-top: 1rem;
+    /* padding: 1.5rem 5%; */
+}
+
+.kerja h3, .kontak h3{
+    text-align: center;
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 700;
+    padding-bottom: 0.5rem;
+    padding-top: 1.5rem;
+    text-shadow: 3px 0 10px rgba(0,0,0,0.5);
+}
+
+.kerja .kerja-paraf, .kontak .kontak-paraf {
+    text-align: center;
+    max-width: 50rem;
+    margin: auto;
+    font-size: 0.5;
+    font-weight: 300;
+    color: #fff;
+}
+
+.kerja .kerja-team {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding-top: 2rem;
+}
+
+.kerja .kerja-team img {
+    height: auto;
+    width: 33rem;
+}
+
+.team-bottom {
+    position: relative;
+    background-image: url('team-4.jpg');
+    background-position: center;
+    object-fit: cover;
+    background-size: cover;
+    height: 40vh;
+    /* background-color: rgba(45, 108, 157, 0.8);
+    background-blend-mode: multiply; */
+}
+
+.team-bottom::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:rgba(255, 255, 255, 0.85);
+}
+
+.kerja-teks {
+    position: relative;
+    padding: 1.5rem 5%;
+    z-index: 55;
+}
+
+.kerja-teks p {
+    padding-top: 1.3rem;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #2D6C9D;
+    padding-bottom: 0.8rem
+}
+
+.kerja-teks h4 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2D6C9D;
+    padding-bottom: 1.3rem;
+    max-width: 50rem;
+}
+
+.kerja-teks a {
+    background-color: var(--primary);
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 0.8rem 1rem;
+    font-weight: 300;
+    border-radius: 5px;
+    transition: 0.3s linear;
+}
+
+.kerja-teks a:hover {
+    background-color: #fff;
+    color: var(--primary);
+}
+/* galeri kerja finish */
+
+/* kontak start */
+.kontak {
+    background-color: var(--primary);
+    height: 70vh;
+    padding: 1.5rem 5%;
+}
+
+.kontak h3 {
+    padding-top: 1.5rem;
+}
+
+.kontak .kontak-paraf {
+    padding-bottom: 4.5rem;
+}
+
+.kontak-wrap {
+    text-align: center;
+    justify-content: space-between;
+    gap: 2rem;
+    display: flex;
+}
+
+.kontak .kontak-contain {
+    background-color: #3674a3;
+    width: 20rem;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+}
+
+.kontak-contain p {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #ffffffd2;
+    text-align: justify;
+    padding-bottom: 0.8rem;
+    padding-top: 0.8rem;
+}
+
+.kontak-contain a {
+    font-weight: 200;
+    font-size: 1rem;
+    color: #38e046;
+}
+/* kontak finish */
+
+/* footer start */
+.footer {
+    padding: 1.5rem 5%;
+    background-color: #ffffff;
+}
+
+.footer .footer-wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+}
+
+.wrap-contain p {
+    max-width: 25rem;
+    font-size: 0.8rem;
+    color: var(--primary);
+    font-weight: 500;
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+}
+
+.wrap-contain .contain-icon a {
+    color: var(--primary);
+}
+
+.phone {
+    padding-left: 1rem;
+}
+
+.instagram {
+    padding-left: 1rem;
+}
+
+.contain-2 h3, .contain-3 h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    padding-bottom: 0.5rem;
+}
+
+.contain-2 .contain-menu a {
+    display: block;
+    padding-bottom: 1rem;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--primary);
+}
+
+.icon-1 .D {
+    padding-bottom: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--primary);
+}
+
+.icon-1 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-1 .secon {
+    height: 32px;
+    /* width: 18px; */
+    color: var(--primary);
+}
+
+.h-cipta {
+    text-align: center;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background-color: var(--bg);
+}
+
+.h-cipta p {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #fff;
+}
+/* footer finish */
+
+/* media query */
+@media (max-width: 1366px) {
+    html {
+        font-size: 85%;
+    }
+
+    .humberger {
+        display: none;
+    }
+
+    .navbar {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 62.5%;
+    }
+
+    .hero-teks {
+        text-align: center;
+    }
+    
+    .hero .hero-teks h3 {
+        padding-top: 3rem;
+        text-shadow: 10px 0 10px rgba(0,0,0,0.9);
+    }
+
+    .hero .hero-teks p {
+        font-size: 0.9rem;
+        font-weight: 300;
+        color: #fff;
+        text-shadow: 10px 0 10px rgba(0,0,0);
+    }
+
+    .hero .hero-teks a {
+        padding: 1rem 2rem;
+        box-shadow: 3px 0 15px rgba(0,0,0,0.5);
+        font-weight: 300;
+    }
+
+    .about {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .about img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .kerja-team {
+        flex-wrap: wrap;
+    }
+
+    .kerja .kerja-team img {
+    height: auto;
+    width: 100%;
+    }
+
+    .kontak h3 {
+        padding-top: 87rem;
+    }
+
+    .kontak {
+    background-color: var(--primary);
+    height: 218vh;
+    }
+
+    .kontak .kontak-wrap {
+        flex-wrap: wrap;
+        margin-left: 2.8rem;
+    }
+
+    .kontak-wrap .kontak-contain {
+        width: 40rem;
+        height: 12rem;
+    }
+
+    .kontak-contain p {
+        text-align: center;
+    }
+
+    .footer .footer-wrap {
+        margin-top: 1rem;
+    }
+
+    .footer {
+        background-color: none;
+    }
+
+    .team-bottom {
+    position: relative;
+    background-image: url('team-4.jpg');
+    background-position: center;
+    object-fit: cover;
+    background-size: cover;
+    height: 25vh;
+    }
+
+    .navbar .humberger {
+        display: inline-block;
+        margin-left: auto;
+    }
+
+    .navbar .nav-menu {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        background-color: #fff;
+        width: 15rem;
+        height: 33vh;
+        transition: 0.3s linear;
+    }
+
+    .navbar .nav-menu.active {
+        right: 0;
+    }
+
+    .navbar .nav-menu a {
+        color: var(--bg);
+        display: block;
+        margin: 1.5rem;
+        padding: 0.5rem;
+        font-size: 1.2rem;
+        font-weight: 300;
+    }
+}
+
+@media (max-width: 450px) {
+    html {
+        font-size: 60%;
+    }
+}
