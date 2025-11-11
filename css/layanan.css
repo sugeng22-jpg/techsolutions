@@ -61,9 +61,10 @@ body {
     color: var(--primary);
 }
 
+
 /* about start */
 .about {
-    background-image: url(about.png);
+    background-image: url(../layanan/about.png);
     background-position: center;
     background-size: cover;
     height: 60vh;
@@ -74,7 +75,7 @@ body {
     font-size: 2rem;
     font-weight: 700;
     color: #fff;
-    padding-top: 47.5vh;
+    padding-top: 48.5vh;
 }
 
 .about-contain p {
@@ -110,57 +111,171 @@ body {
     background-color: #0f1418;
 }
 
-.about-wrap {
+/* layanan start */
+.contain {
+    padding: 1.5rem 5%;
     display: flex;
-    padding: 4.5rem 5% 1.5rem;
-    padding-bottom: 0;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
 }
 
-.about-wrap img {
-    opacity: 0;
-    transform: translateX(-50px);
-    animation: fadeUp 1.5s forwards;
+.contain-serv {
+    background-color: var(--primary);
+    background: linear-gradient(to top right, #102637, var(--primary));
+    padding: 1rem 2rem;
+    max-width: 23.5rem;
+    margin-top: 2rem;
+    border-radius: 40px;
+    /* box-shadow: 5px 8px 10px rgba(51, 40, 40, 0.8); */
 }
 
-@keyframes fadeUp {
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-}
-
-.about-wrap .wrap-teks {
-    padding-left: 1rem;
-    padding-top: 1.3rem;
-}
-
-.wrap-teks {
+.contain .contain-serv {
     opacity: 0;
     transform: translateX(50px);
-    animation: fadeUp 1.5s forwards;
+    animation: fadeUp 1.5s ease forwards;
 }
 
 @keyframes fadeUp {
     to {
-        transform: translateX(0);
         opacity: 1;
+        transform: translateX(0);
     }
 }
 
-.wrap-teks p {
-    font-size: 0.8rem;
-    font-weight: 150;
-    color: #fff;
-    padding-bottom: 1rem;
-    text-indent: 2rem;
-    text-align: justify;
+.contain-serv .img {
+    text-align: center;
 }
-/* about finish */
 
+.contain-serv .h3-web {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #e6e3e3;
+    text-align: center;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+}
 
+.contain-serv .h4-drag {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #85c3f1;
+    text-align: center;
+    padding-bottom: 1.1rem;
+}
 
+.contain-serv .p-buat {
+    font-size: 0.9rem;
+    font-weight: 150;
+    color: #e6e3e3;
+    text-align: center;
+    padding-bottom: 1.1rem;
+}
 
+.wrap {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding-bottom: 1.1rem;
+}
 
+.wrap .clock {
+    color: #85c3f1;
+}
+
+.wrap .TL {
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: #85c3f1;
+    padding-bottom: 0.2rem;
+}
+
+.wrap .HM {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #e6e3e3;
+}
+
+.wrap .user {
+    color:#85c3f1;
+}
+
+.wrap .K {
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: #85c3f1;
+    padding-bottom: 0.2rem;
+}
+
+.wrap .M {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #e6e3e3;
+}
+
+.h3-fitur {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #e6e3e3;
+    padding-bottom: 0.5rem;
+}
+
+.fitur-icon {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 0.8rem;
+}
+
+.check {
+    color: #2cd32c;
+}
+
+.p-visual {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #e6e3e3;
+}
+
+.tagline h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #e6e3e3;
+    padding-bottom: 0.3rem;
+}
+
+.tagline p {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #e6e3e3;
+    padding-bottom: 0.8rem;
+}
+
+.last h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #85c3f1;
+    padding-bottom: 0.5rem;
+}
+
+.last span {
+    color: #e6e3e3;
+}
+
+.info {
+    background-color: #e6e3e3;
+    padding: 0.8rem 1.2rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+}
+
+.info a {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #2D6C9D;
+}
+/* layanan finish */
 
 
 /* footer start */
@@ -296,20 +411,15 @@ body {
         padding-top: 33.5rem;
     }
 
-    .about-wrap {
+    .contain {
         flex-wrap: wrap;
     }
 
-    .about-wrap img {
-        display: block;
+    .contain .contain-serv {
         margin-left: auto;
         margin-right: auto;
-        width: 40rem;
-        height: auto;
-    }
-
-    .about-wrap .wrap-teks {
-        margin-bottom: 2rem;
+        margin-top: 4rem;
+        padding: 2rem 4rem;
     }
 }
 
